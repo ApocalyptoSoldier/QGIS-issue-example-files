@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Height</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">1293.9797363281</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1333.0402832031</MDI>
+      <MDI key="STATISTICS_MEAN">1315.3332652035</MDI>
+      <MDI key="STATISTICS_STDDEV">9.656311135281</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">99.9</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
