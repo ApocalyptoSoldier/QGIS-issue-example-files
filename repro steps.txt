@@ -1,0 +1,5 @@
+1. Launch QGIS desktop (I tested with 4.0.0-Norrköping, but my brother was using an earlier version at the time)
+	Launching by clicking on the *qgz file directly does not have the issue
+2. Select the CBD.qgz file either from the recents list or through Project -> Open
+3. Go to Project -> Import/Export -> Export Project to DXF
+4. Export using the project default CRS        
